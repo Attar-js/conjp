@@ -1,0 +1,95 @@
+/* TAMBAHKAN INI DI PALING ATAS */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap');
+
+/* Mengatur tampilan dasar halaman */
+body {
+    /* UBAH/TAMBAHKAN FONT INI */
+    font-family: 'Noto Sans JP', 'Arial', sans-serif;
+    background-color: #fce4ec; /* Warna pink muda */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden; /* Mencegah scroll saat tombol bergerak */
+}
+
+/* Kontainer utama untuk pertanyaan */
+.container {
+    text-align: center;
+    background-color: white;
+    padding: 30px 25px; 
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    width: 90%; 
+    max-width: 450px; 
+    box-sizing: border-box; 
+}
+
+/* Gambar GIF */
+.gif {
+    width: 250px;
+    max-width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border-radius: 15px;
+}
+
+/* Teks pertanyaan */
+h2 {
+    color: #d81b60; /* Warna pink tua */
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+/* Area untuk tombol */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    position: relative; 
+    height: 50px;
+}
+
+/* Tombol dasar */
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    /* Tambahkan font-family di sini juga agar konsisten */
+    font-family: 'Noto Sans JP', 'Arial', sans-serif; 
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Tombol 'Iya' */
+#yesButton {
+    background-color: #4CAF50; /* Hijau */
+    color: white;
+}
+
+#yesButton:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+/* Tombol 'Tidak' */
+#noButton {
+    background-color: #f44336; /* Merah */
+    color: white;
+    /* Ingat: Hapus 'position: absolute;' dari sini */
+}
+
+/* CSS untuk tampilan setelah 'Iya' diklik */
+.container.success h2 {
+    color: #2e7d32; /* Hijau tua */
+}
+
+.container.success .buttons {
+    display: none; /* Sembunyikan tombol */
+}
